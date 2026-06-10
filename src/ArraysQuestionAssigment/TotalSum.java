@@ -14,6 +14,8 @@ public class TotalSum {
             arr[i] = sc.nextInt();
             sum+=arr[i];
         }
+        // Use Arrays.stream to create IntStream and sum it
+        // return Arrays.stream(arr).sum();
         System.out.println("sum:"+sum);
     }
 }
